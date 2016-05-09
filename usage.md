@@ -1,3 +1,5 @@
+# Image Store - Example code 
+
 This simple example demonstrates how to use this library in a [Nette](https://doc.nette.org/cs/2.3/quickstart) application using the [Doctrine](http://docs.doctrine-project.org/projects/doctrine-orm/en/latest/tutorials/getting-started.html).
 
 It assumes that you have the Doctrine EntityManager available trough the application DI container.
